@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Growth & Learning</title>
+<style>
+  body {
+    background: url('https://html.com/wp-content/uploads/html-hpg-sublime.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  }
+
+  .question {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+  }
+
+  .hint {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #ddd;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  }
+
+  .answer-box {
+    display: inline-block;
+    background: rgba(0,0,0,0.7);
+    color: rgba(255,255,255,0);
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    font-size: 1.2rem;
+    user-select: none;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    max-width: 600px;
+    margin: 0 auto 30px;
+  }
+
+  .answer-box.reveal {
+    background: rgba(255,255,255,0.9);
+    color: #000;
+    transform: scale(1.05);
+  }
+
+  .answer-box:hover {
+    transform: scale(1.05);
+    background: rgba(0,0,0,0.8);
+  }
+</style>
+</head>
+<body>
+
+<!-- Disclaimer -->
+<p id="disclaimer" style="background: rgba(255,255,255,0.8); color: #000; padding: 10px 15px; border-radius: 8px; max-width: 800px; margin: 20px auto; text-align:center; font-weight:bold;">
+  Disclaimer: The photo below is linked to my video(supposed to be posted on Seesaw). Apologies that I cannot embed directly on page as a result of Youtube blocking me from making the video be able to play directly on the page itself.</p>
+
+
+<!-- Video Link -->
+<p class="hint">Click the photo below to go to the Youtube video.</p>
+<a id="video-link" href="https://www.youtube.com/watch?v=AdCDSIWhQi4" target="_blank" rel="noopener">
+  <img src="WIN_20251115_19_24_55_Pro.jpg" 
+       alt="Video Thumbnail"
+       style="width:400px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.5);">
+</a>
+
+<!-- Yes/No Question -->
+<section style="margin:20px 0 40px;">
+  <p class="question">Do you want to proceed?</p>
+  <button onclick="toggleContent(true)" style="margin-right:10px; padding:10px 20px; font-weight:bold; border-radius:8px; cursor:pointer;">Yes</button>
+  <button onclick="toggleContent(false)" style="padding:10px 20px; font-weight:bold; border-radius:8px; cursor:pointer;">No</button>
+</section>
+
+<!-- Full page content -->
+<div id="page-content" style="display:none;">
+
+<h1>Personal Growth & Learning</h1>
+<section>
+  <p class="question">Q1: What is something new this year that you are proud of?</p>
+  <p class="hint">Click the box below to reveal your answer</p>
+  <div class="answer-box" role="button" tabindex="0"
+       onclick="this.classList.toggle('reveal')"
+       onkeypress="if(event.key==='Enter' || event.key===' ') this.classList.toggle('reveal')">
+    Learning to make this page.
+  </div>
+
+  <p class="question">Q2: What is one thing you can do now that you couldn't do at the start of the year?</p>
+  <p class="hint">Click the box below to reveal your answer</p>
+  <div class="answer-box" role="button" tabindex="0"
+       onclick="this.classList.toggle('reveal')"
+       onkeypress="if(event.key==='Enter' || event.key===' ') this.classList.toggle('reveal')">
+    Making Scratch projects.
+  </div>
+</section>
+
+<h1>Memorable Experiences</h1>
+<section>
+  <p class="question">Q3: Who is someone in school who made a difference to you?</p>
+  <p class="hint">Click the box below to reveal your answer</p>
+  <div class="answer-box" role="button" tabindex="0"
+       onclick="this.classList.toggle('reveal')"
+       onkeypress="if(event.key==='Enter' || event.key===' ') this.classList.toggle('reveal')">
+    Yuchen (2 Humility).
+  </div>
+</section>
+
+<h1>Looking Ahead</h1>
+<section>
+  <p class="question">Q4: What is one goal you want to set for yourself next year?</p>
+  <p class="hint">Click the box below to reveal your answer</p>
+  <div class="answer-box" role="button" tabindex="0"
+       onclick="this.classList.toggle('reveal')"
+       onkeypress="if(event.key==='Enter' || event.key===' ') this.classList.toggle('reveal')">
+    To go for Robotics competitions.
+  </div>
+</section>
+
+<h1>Values & Character</h1>
+<section>
+  <p class="question">Q5: How have you become a better classmate this year?</p>
+  <p class="hint">Click the box below to reveal your answer</p>
+  <div class="answer-box" role="button" tabindex="0"
+       onclick="this.classList.toggle('reveal')"
+       onkeypress="if(event.key==='Enter' || event.key===' ') this.classList.toggle('reveal')">
+    I can suit myself to my friends' way of fun and not force them to do things they do not want to do.
+  </div>
+</section>
+
+</div>
+
+<script>
+  function toggleContent(show) {
+    document.getElementById('page-content').style.display = show ? 'block' : 'none';
+    document.getElementById('disclaimer').style.display = show ? 'block' : 'none';
+    document.getElementById('video-link').style.display = show ? 'block' : 'none';
+  }
+</script>
+
+</body>
+</html>
